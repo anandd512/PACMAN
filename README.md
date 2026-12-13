@@ -4,9 +4,7 @@ A from-scratch Pacman in plain JavaScript, built as a learning project to find o
 
 **Play it in your browser:** [ananddeshpande.in/projects/pacman](https://ananddeshpande.in/projects/pacman/) · **Full screen:** [ananddeshpande.in/play/pacman](https://ananddeshpande.in/play/pacman/)
 
-<p align="center">
-  <img src="docs/screenshots/board.png" alt="A game of Pacman in progress, with Pacman in the maze and the red, pink and cyan ghosts" width="420">
-</p>
+![A game of Pacman in progress, with Pacman in the maze and the red, pink and cyan ghosts chasing.](docs/screenshots/cover.webp)
 
 ## How to play
 
